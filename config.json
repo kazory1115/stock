@@ -1,0 +1,19 @@
+{
+  "watchlist": "watchlist.txt",
+  "refresh": 10,
+  "batch_size": 50,
+  "detail": false,
+  "auto_refresh": true,
+  "use_color": true,
+  "color_mode": "tw",
+  "columns": [
+    "code",
+    "name",
+    "price",
+    "change",
+    "change_pct",
+    "volume_lots",
+    "status",
+    "quote_time"
+  ]
+}
